@@ -51,14 +51,14 @@ Built candidate-facing preparation workflows focused on role-specific practice, 
 
 ## 🧰 Tech I Use
 
-**Languages:** Java, JavaScript, TypeScript, Python  
-**Backend:** Spring Boot, Node.js, REST APIs, microservices, socket programming  
-**AI / NLP:** LLMs, NLP pipelines, NER, OCR, semantic matching, vector-based ranking, conversational AI  
-**Computer Vision:** OpenCV, MediaPipe, face/head/gaze analysis, behavioral signals  
-**Speech / Audio:** transcription analysis, diarization, external voice detection, fluency signals  
-**Infrastructure:** AWS, Azure, Linux, Docker  
-**Databases:** MongoDB, PostgreSQL, MySQL  
-**Product:** workflow design, wireframing. dashboards, audit trails, solution design
+- **Languages:** Java, JavaScript, TypeScript, Python  
+- **Backend:** Spring Boot, Node.js, REST APIs, microservices, socket programming  
+- **AI / NLP:** LLMs, NLP pipelines, NER, OCR, semantic matching, vector-based ranking, conversational AI  
+- **Computer Vision:** OpenCV, MediaPipe, face/head/gaze analysis, behavioral signals  
+- **Speech / Audio:** transcription analysis, diarization, external voice detection, fluency signals  
+- **Infrastructure:** AWS, Azure, Linux, Docker  
+- **Databases:** MongoDB, PostgreSQL, MySQL  
+- **Product:** workflow design, wireframing. dashboards, audit trails, solution design
 
 ---
 
